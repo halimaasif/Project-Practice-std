@@ -1,0 +1,16 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.bg-screen{
+    background-image: url("img2.jpg");
+    background-size: cover ;
+    height: 100vh; 
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.overlay{
+    height: 100vh;
+    background: rgba(0,0,0,0.4);
+    backdrop-filter: blur(6px);
+}
